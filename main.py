@@ -14,4 +14,6 @@ c = 1
 # cls - clear screen - czyszczenie konsoli
 
 # git config --list  -wyjscie "q"
-# git log - status zrzutow
+# git log - status zrzutow - na zielono jest aktualny stan
+# git checkout -b - przenoszenie do galezi, bez b - nie galaz
+# git branch -d -- usuwanie galezi
