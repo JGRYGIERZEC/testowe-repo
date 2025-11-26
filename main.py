@@ -17,3 +17,4 @@ c = 1
 # git log - status zrzutow - na zielono jest aktualny stan
 # git checkout -b - przenoszenie do galezi, bez b - nie galaz
 # git branch -d -- usuwanie galezi
+#   git switch -  - wracanie do bazowego
