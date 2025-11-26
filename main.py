@@ -18,3 +18,7 @@ c = 1
 # git checkout -b - przenoszenie do galezi, bez b - nie galaz
 # git branch -d -- usuwanie galezi
 #   git switch -  - wracanie do bazowego
+# git switch -c - dodanie galezi
+# git merge "" - pool request - zasilenie glownej galezi -
+# git hub = git lab = ..
+# kanban - do zarzadzania
