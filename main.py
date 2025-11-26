@@ -8,6 +8,10 @@ c = 1
 # git status - sprawdzenie obecnego statusu
 # git add - dodowania pliku do repozytorium - dajemy go jak mamy juz zaktualziowany projekt - potem commit
 # git add . - dodaj wszystko wtedy wazne ignore zeby nie szedl venw (zbedne plik pycharma)
-# git commit -m "wiadomosc" tworzy snap shot , podsumowanie czesci pracy
+# git commit -m "wiadomosc" tworzy snap shot , podsumowanie czesci pracy, zaklejanie pudelka do wysylki
+# trelo do zarządzania projktem - sprawdzic ??
 
 # cls - clear screen - czyszczenie konsoli
+
+# git config --list  -wyjscie "q"
+# git log - status zrzutow
